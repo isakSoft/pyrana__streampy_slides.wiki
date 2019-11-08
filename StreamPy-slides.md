@@ -18,6 +18,8 @@
 ### Python LOVES Linux (Ubuntu/Fedora/Mint/Centos)
 
 ---
+# (Slide 2) - Python environment karma
+
 ![Python environment](https://imgs.xkcd.com/comics/python_environment.png)
 
 ---
@@ -30,7 +32,7 @@
 
 ---
 
-# (Slide 2) - asyncio + websocket = streampy
+# (Slide 3) - asyncio + websocket = streampy
 
 Python version used is 3.6.8.
 
@@ -116,7 +118,7 @@ NO problem [mypy](https://github.com/python/mypy) is here to help ...
 ## Bonuses (No money just tips... )
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-# (Slide 3) - Python resources
+# (Slide 4) - Python resources
 - [asciinema](https://asciinema.org/)
 - [Python resources](https://realpython.com)
 - [Awesome python](https://github.com/vinta/awesome-python)

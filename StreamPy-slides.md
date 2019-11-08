@@ -36,7 +36,7 @@ Python version used is 3.6.8.
 
 ## asyncio
 
-!Prone to changes
+==> Prone to changes <==
 
 `At the heart of async IO are coroutines.`
 
@@ -110,15 +110,13 @@ A WebSocket connection allows full-duplex communication between a client and ser
 ### Why websocket
 KISS: HTTP is not meant for keeping open a connection
 
-# Strongly typed PL ? (Java, C#)
+## Strongly typed PL ? (Java, C#)
 NO problem [mypy](https://github.com/python/mypy) is here to help ...
 
----
-
-# (Slide 3) - Bonuses (No money just tips... )
+## Bonuses (No money just tips... )
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-# (Slide 4) - Python resources
+# (Slide 3) - Python resources
 - [asciinema](https://asciinema.org/)
 - [Python resources](https://realpython.com)
 - [Awesome python](https://github.com/vinta/awesome-python)
@@ -130,7 +128,5 @@ NO problem [mypy](https://github.com/python/mypy) is here to help ...
 - [Concurrency and multithreading](https://docs.python.org/3/library/asyncio-dev.html#asyncio-multithreading)
 
 ---
-
-# No Q&A - we are developers
 
 ## Thank you @ AI

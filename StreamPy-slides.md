@@ -1,4 +1,4 @@
-# StreamPy - Real time data receiver
+# (Slide 1) - StreamPy - Real time data receiver
 
 - Two main components:
     - Data provider (crypto exchange - [okex](https://www.okex.com/docs/en/))
@@ -30,7 +30,7 @@
 
 ---
 
-# asyncio + websocket = streampy
+# (Slide 2) - asyncio + websocket = streampy
 
 Python version used is 3.6.8.
 
@@ -115,10 +115,10 @@ NO problem [mypy](https://github.com/python/mypy) is here to help ...
 
 ---
 
-# Bonuses (No money just tips... )
+# (Slide 3) - Bonuses (No money just tips... )
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-# Python resources
+# (Slide 4) - Python resources
 - [asciinema](https://asciinema.org/)
 - [Python resources](https://realpython.com)
 - [Awesome python](https://github.com/vinta/awesome-python)
